@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-de-fundo: #050609;
+    --cor-fundo-secundario: #0B0F19;
+    --cor-destaque: #1769FF;
+    --cor-texto: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: var(--cor-texto);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    width: 100%;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 200px;
+    height:auto;
+    object-fit: contain;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    gap: 40px;
+}
+
+.menu a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 3px;
+    background-color: var(--cor-destaque);
+    transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+main {
+    width: 100%;
+}
+
+.servicos {
+    padding: 70px 10%;
+}
+
+.introducao {
+    margin-bottom: 50px;
+    margin-top: -30px;
+}
+
+.titulo {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: var(--cor-destaque);
+}
+
+.introducao p {
+    color: var(--cor-texto);
+    font-size: 17px;
+    margin-top: 30px;
+}
+
+
+.lista-servicos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card-servico {
+    background-color: var(--cor-fundo-secundario);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid var(--cor-destaque);
+    transition: 0.3s ease;
+}
+
+.card-servico:hover {
+    background-color: white;
+    color: black;
+    transform: translateY(-4px);
+    border-color: white;
+    box-shadow: 0 0 15px white;
+}
+
+.card-servico h2 {
+    color: var(--cor-destaque);
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.card-servico p {
+    color: white;
+    line-height: 1.6;
+    transition: 0.3s ease;
+}
+
+.card-servico:hover h2,
+.card-servico:hover p {
+    color: var(--cor-destaque);
+}
+
+.rodape {
+    width: 100%;
+    background-color: var(--cor-de-fundo);
+    color: white;
+    font-size: 15px;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+
+}
